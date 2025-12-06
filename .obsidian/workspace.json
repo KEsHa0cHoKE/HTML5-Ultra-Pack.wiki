@@ -41,6 +41,20 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "YGsettings.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "YGsettings"
+            }
+          },
+          {
+            "id": "31cf20c6e54d0ad1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "YG/YG.md",
                 "mode": "source",
                 "source": false
@@ -50,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -212,21 +226,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "c5fd03148a08d516",
+  "active": "31cf20c6e54d0ad1",
   "lastOpenFiles": [
-    "YG",
-    "Настройки.md",
-    "Быстрый старт.md",
-    "Storage.md",
+    "YGsettings.md",
     "YG/YG.md",
-    "_Sidebar.md",
+    "Home.md",
+    "Быстрый старт.md",
     "Примеры.md",
-    "adv.md",
-    "audio.md",
-    "platform.md",
+    "_Sidebar.md",
+    "YG/audio.md",
+    "YG/storage.md",
+    "YG",
+    "YG/adv.md",
+    "YG/platform.md",
     "ygsettings_config.md",
     "Settings.md",
-    "Home.md",
     "quickstart.md"
   ]
 }
