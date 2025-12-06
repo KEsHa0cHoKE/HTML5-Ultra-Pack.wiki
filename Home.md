@@ -1,7 +1,7 @@
 # Документация Yandex Games SDK
 
-- [Быстрый старт](quickstart.md)
+- [Быстрый старт](quickstart)
 
-- [Настройка конфигурации в файле YGsettings](ygsettings_config.md)
+- [Настройка конфигурации в файле YGsettings](Настройки)
 
-- [Документация по объекту YG](yg_object.md)
+- [Документация по объекту YG](YG.md)
