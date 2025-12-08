@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "YG/adv.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "adv"
             }
           }
         ],
@@ -228,13 +228,13 @@
   },
   "active": "46eedd9bdb821f6c",
   "lastOpenFiles": [
+    "Home.md",
     "YG/storage.md",
     "YG/YG.md",
     "_Sidebar.md",
     "Быстрый старт.md",
     "Поддерживаемые.md",
     "Примеры.md",
-    "Home.md",
     "YGsettings.md",
     "YG/adv.md",
     "YG/audio.md",
