@@ -16,9 +16,8 @@
 | `.send([callback], [callbackFailed])` | `Undefined`      | Отправляет структуру `YG.data` на сервер платформы    |
 | `.get([callback], [callbackFailed])`  | `Undefined`      | Асинхронно получает данные `data` с сервера платформы |
 | `.deleteAll()`                        | `Undefined`      | Удаляет все сохраненные данные                        |
-***
-#### `.send([callback], [callbackFailed])` → `Undefined`
 
+#### `.send([callback], [callbackFailed])` → `Undefined`
 
 > Отправляет структуру `YG.data` на сервер платформы, либо в локальные файлы в тестовом билде.
 
@@ -36,7 +35,6 @@ YG.storage.data.send(
 );
 ```
 
-***
 #### `.get([callback], [callbackFailed])` → `Undefined`
 
 > [!tip]
@@ -55,9 +53,8 @@ YG.storage.data.get(
     function() { show_debug_message("Ошибка загрузки"); }
 );
 ```
-***
-#### `.deleteAll()` → `Undefined`
 
+#### `.deleteAll()` → `Undefined`
 
 > Отправляет на сервер платформы или в локальный файл пустую структуру, которая перезапишет собой сейвы, удалив их.
 
@@ -65,9 +62,8 @@ YG.storage.data.get(
 ```gml
 YG.storage.data.deleteAll();
 ```
-***
-## `stats`: `Struct`
 
+## `stats`: `Struct`
 
 > [!warning]
 > Поддерживается только для Yandex Games SDK
@@ -77,9 +73,8 @@ YG.storage.data.deleteAll();
 | Свойство | Тип | Описание |
 |----------|-----|----------|
 | `is_supported` | `Bool` | Поддерживается ли на платформе хранилище `stats` |
-***
-#### `is_supported`: `Bool`
 
+#### `is_supported`: `Bool`
 
 > Поддерживается ли на платформе хранилище `stats`
 
@@ -90,9 +85,8 @@ YG.storage.data.deleteAll();
 | `.send([callback], [callbackFailed])` | `Undefined` | Сохраняет данные stats на сервер платформы |
 | `.get([callback], [callbackFailed])` | `Undefined` | Асинхронно получает данные сохранений stats с сервера |
 | `.deleteAll()` | `Undefined` | Удаляет все сохраненные данные stats |
-***
-#### `.send([callback], [callbackFailed])` → `Undefined`
 
+#### `.send([callback], [callbackFailed])` → `Undefined`
 
 > Сохраняет данные stats на сервер платформы, либо в локальные файлы при тесте.
 
@@ -109,9 +103,8 @@ YG.storage.stats.send(
     function() { show_debug_message("Ошибка сохранения данных"); }
 );
 ```
-***
-#### `.get([callback], [callbackFailed])` → `Undefined`
 
+#### `.get([callback], [callbackFailed])` → `Undefined`
 
 > [!tip]
 > В обычных сценариях использования вам не нужно вызывать этот метод, поскольку при инициализации SDK структура `YG.stats` синхронизирует значения переменных с сервером автоматически
@@ -129,9 +122,8 @@ YG.storage.stats.get(
     function() { show_debug_message("Ошибка загрузки данных"); }
 );
 ```
-***
-#### `.deleteAll()` → `Undefined`
 
+#### `.deleteAll()` → `Undefined`
 
 > Отправляет на сервер платформы или в локальный файл пустую структуру, которая перезапишет собой сейвы, удалив их.
 
