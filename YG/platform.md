@@ -2,9 +2,22 @@
 
 `platform` предоставляет информацию о текущей платформе и состоянии приложения.
 
+## 🧭 Навигация
+
+- [Свойства](#свойства)
+
 ## Свойства
 
-- `YG.platform.id`: `String(PG_PLATFORM_*)` - [ID платформы](Поддерживаемые)
-- `YG.platform.is_audio_enabled`: `Bool` - включен ли звук на платформе (Всегда `true` если Yandex SDK)
-- `YG.platform.is_paused`: `Bool` - приостановлена ли игра
-- `YG.platform.is_visible`: `Bool` - открыта ли вкладка с игрой (Всегда `true` если Yandex SDK)
+| Свойство | Тип | Описание |
+|----------|-----|----------|
+| `YG.platform.id` | `String(PG_PLATFORM_*)` | [ID платформы](Поддерживаемые) |
+| `YG.platform.is_audio_enabled` | `Bool` | Включен ли звук на платформе (Всегда `true` если Yandex SDK) |
+| `YG.platform.is_paused` | `Bool` | Приостановлена ли игра |
+| `YG.platform.is_visible` | `Bool` | Открыта ли вкладка с игрой (Всегда `true` если Yandex SDK) |
+
+## См. также
+
+- [[YG]] - Главная страница объекта YG
+- [[adv]] - Реклама
+- [[audio]] - Управление аудио
+- [[storage]] - Хранилище данных
