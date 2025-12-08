@@ -14,8 +14,9 @@
 | `YG.platform.is_audio_enabled` | `Bool` | Включен ли звук на платформе (Всегда `true` если Yandex SDK) |
 | `YG.platform.is_paused` | `Bool` | Приостановлена ли игра |
 | `YG.platform.is_visible` | `Bool` | Открыта ли вкладка с игрой (Всегда `true` если Yandex SDK) |
-
+***
 ## См. также
+
 
 - [[YG]] - Главная страница объекта YG
 - [[adv]] - Реклама
