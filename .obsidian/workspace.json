@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Быстрый старт.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Быстрый старт"
             }
           }
         ],
@@ -200,18 +200,18 @@
   },
   "active": "ae1c78cfbb8e631f",
   "lastOpenFiles": [
-    "Home.md",
+    "YG/storage.md",
     "YG/adv.md",
+    "YGsettings.md",
     "_Sidebar.md",
+    "Home.md",
     "Быстрый старт.md",
     "Поддерживаемые.md",
     "Примеры.md",
     "reward.md",
     "interstitial.md",
     "banner.md",
-    "YGsettings.md",
     "YG/stats.md",
-    "YG/storage.md",
     "YG/data.md",
     "YG/platform.md",
     "YG/YG.md",
