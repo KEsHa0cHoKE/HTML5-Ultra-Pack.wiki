@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "YG/storage.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "storage"
+              "title": "_Sidebar"
             }
           }
         ]
@@ -185,11 +185,11 @@
   },
   "active": "ea96a95643f51468",
   "lastOpenFiles": [
+    "YG/storage.md",
+    "YG/YG.md",
     "YG/stats.md",
     "YG/data.md",
-    "YG/storage.md",
     "YG/platform.md",
-    "YG/YG.md",
     "_Sidebar.md",
     "YGsettings.md",
     "YG/adv.md",
