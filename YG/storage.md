@@ -80,11 +80,11 @@ YG.storage.data.deleteAll();
 
 ### Методы
 
-| Метод | Возвращаемый тип | Описание |
-|-------|------------------|----------|
-| `.send([callback], [callbackFailed])` | `Undefined` | Сохраняет данные stats на сервер платформы |
-| `.get([callback], [callbackFailed])` | `Undefined` | Асинхронно получает данные сохранений stats с сервера |
-| `.deleteAll()` | `Undefined` | Удаляет все сохраненные данные stats |
+| Метод                                 | Возвращаемый тип | Описание                                              |
+| ------------------------------------- | ---------------- | ----------------------------------------------------- |
+| `.send([callback], [callbackFailed])` | `Undefined`      | Сохраняет данные stats на сервер платформы            |
+| `.get([callback], [callbackFailed])`  | `Undefined`      | Асинхронно получает данные сохранений stats с сервера |
+| `.deleteAll()`                        | `Undefined`      | Удаляет все сохраненные данные stats                  |
 
 #### `.send([callback], [callbackFailed])` → `Undefined`
 
