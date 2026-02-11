@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "YGsettings.md",
+                "file": "YG/YG.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "YGsettings"
+              "title": "YG"
             }
           }
         ]
@@ -185,6 +185,8 @@
   },
   "active": "ea96a95643f51468",
   "lastOpenFiles": [
+    "_Sidebar.md",
+    "YGsettings.md",
     "YG/storage.md",
     "data.md",
     "YG/YG.md",
@@ -196,8 +198,6 @@
     "Примеры.md",
     "Поддерживаемые.md",
     "Быстрый старт.md",
-    "YGsettings.md",
-    "_Sidebar.md",
     "Поддерживаемые платформы.md",
     "YG",
     "ygsettings_config.md",
