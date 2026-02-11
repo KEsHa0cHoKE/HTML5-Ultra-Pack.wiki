@@ -23,7 +23,6 @@
 | *(опционально)* `_callback`       | `Function` | Коллбек при успешной отправке данных |
 | *(опционально)* `_callbackFailed` | `Function` | Коллбек при неудаче                  |
 
-**Пример:**
 ```gml
 YG.data.level = 5;
 YG.data.score = 1000;
@@ -47,7 +46,6 @@ YG.storage.data.send(
 | *(опционально)* `_callback`       | `Function` | Коллбек при успешном получении данных |
 | *(опционально)* `_callbackFailed` | `Function` | Коллбек при неудаче                   |
 
- **Пример:**
 ```gml
 YG.storage.data.get(
     function() { show_debug_message("Данные успешно загружены: " + string(YG.data)); },
