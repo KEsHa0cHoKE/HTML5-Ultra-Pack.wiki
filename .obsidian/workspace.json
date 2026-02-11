@@ -42,7 +42,7 @@
               "type": "markdown",
               "state": {
                 "file": "YG/YG.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -214,14 +214,14 @@
   },
   "active": "ea96a95643f51468",
   "lastOpenFiles": [
-    "YG/storage.md",
+    "_Sidebar.md",
     "YG/YG.md",
+    "YG/storage.md",
     "YG/audio.md",
     "YG/platform.md",
     "Поддерживаемые.md",
     "YGsettings.md",
     "YG/adv.md",
-    "_Sidebar.md",
     "Быстрый старт.md",
     "Home.md",
     "Примеры.md",
